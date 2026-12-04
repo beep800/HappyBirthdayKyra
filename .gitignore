@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# PyInstaller build output (the .exe is shared through GitHub Releases, not the repo)
+build/
+dist/
+*.spec
+
+# Editor / tool folders
+.idea/
+.vscode/
+.claude/
